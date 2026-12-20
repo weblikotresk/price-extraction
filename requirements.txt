@@ -1,0 +1,7 @@
+torch>=2.6
+pandas
+huggingface_hub>=0.34,<1
+transformers~=4.57
+accelerate>=1
+peft==0.19.1
+bitsandbytes~=0.46

@@ -1,0 +1,9 @@
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/Qwen_final.ipynb
+!/checkpoint-775/
+/checkpoint-775/*
+!/checkpoint-775/adapter_config.json
+!/checkpoint-775/adapter_model.safetensors
